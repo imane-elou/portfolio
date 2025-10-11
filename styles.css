@@ -758,6 +758,51 @@ body {
     text-shadow: 0 0 20px #00ffff;
 }
 
+.projects-notice {
+    background: rgba(0, 255, 255, 0.1);
+    border: 2px solid #00ffff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin: 2rem auto;
+    max-width: 800px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    animation: pulse-notice 2s ease-in-out infinite alternate;
+}
+
+.notice-icon {
+    font-size: 2rem;
+    animation: bounce 1s ease-in-out infinite alternate;
+}
+
+.notice-text {
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+@keyframes pulse-notice {
+    0% {
+        box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    }
+    100% {
+        box-shadow: 0 0 30px rgba(0, 255, 255, 0.4);
+    }
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-5px);
+    }
+}
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
@@ -1328,6 +1373,17 @@ body {
 .contact-value {
     color: #ffffff;
     font-size: 1.1rem;
+}
+
+.contact-link {
+    color: #00ffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #00ffff;
 }
 
 /* Profile Image Styles */

@@ -25,6 +25,9 @@ function showPage(pageId) {
         }
         updateNavigation(activeSection);
         
+        // Scroll to top of the page
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        
         // Add page transition effect
         targetPage.style.opacity = '0';
         targetPage.style.transform = 'translateY(20px)';
